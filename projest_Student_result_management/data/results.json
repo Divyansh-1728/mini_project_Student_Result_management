@@ -1,0 +1,11 @@
+[
+  {
+    "id": "r1",
+    "studentId": "s1",
+    "studentName": "satya",
+    "subject": "Mathematics",
+    "marks": 92,
+    "grade": "A+",
+    "examDate": "2025-11-19"
+  }
+]

@@ -1,0 +1,4 @@
+[
+  { "id": "sec1", "name": "Section A", "description": "First year CS" },
+  { "id": "sec2", "name": "Section B", "description": "Second year CS" }
+]

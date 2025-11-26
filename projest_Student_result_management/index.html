@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Result Management System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-wrap">
+    <div class="hero-card">
+      <div class="top-header">
+        <h1 class="title">Student Result Management System</h1>
+        <div class="subtitle">Manage students, sections, and academic results</div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-tab="students">Students</button>
+          <button class="tab" data-tab="sections">Sections</button>
+          <button class="tab" data-tab="results">Results</button>
+        </div>
+      </div>
+
+      <div class="inner-card">
+        <!-- STUDENTS PANEL -->
+        <section id="students" class="panel">
+          <div class="section-head">
+            <div>
+              <div class="section-title">Student Management</div>
+              <div class="section-sub">Manage students, sections and enrollment</div>
+            </div>
+            <button class="add-btn" id="open-add-student">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              Add New Student
+            </button>
+          </div>
+
+          <div class="table-wrap">
+            <table id="students-table" aria-live="polite">
+              <thead>
+                <tr>
+                  <th>NAME</th>
+                  <th>EMAIL</th>
+                  <th>SECTION</th>
+                  <th>ENROLLMENT DATE</th>
+                  <th>ACTIONS</th>
+                </tr>
+              </thead>
+              <tbody id="students-body"></tbody>
+            </table>
+            <div id="table-state" class="state"></div>
+          </div>
+        </section>
+
+        <!-- SECTIONS PANEL -->
+        <section id="sections" class="panel" style="display:none">
+          <div class="section-head">
+            <div>
+              <div class="section-title">Section Management</div>
+              <div class="section-sub">Create and manage sections</div>
+            </div>
+            <button class="add-btn" id="open-add-section">Add New Section</button>
+          </div>
+
+          <div class="table-wrap">
+            <table id="sections-table">
+              <thead>
+                <tr><th>NAME</th><th>DESCRIPTION</th><th>TOTAL STUDENTS</th><th>ACTIONS</th></tr>
+              </thead>
+              <tbody id="sections-body"></tbody>
+            </table>
+            <div id="sections-state" class="state"></div>
+          </div>
+        </section>
+
+        <!-- RESULTS PANEL -->
+        <section id="results" class="panel" style="display:none">
+          <div class="section-head">
+            <div>
+              <div class="section-title">Results</div>
+              <div class="section-sub">Add and filter results</div>
+            </div>
+            <button class="add-btn" id="open-add-result">Add New Result</button>
+          </div>
+
+          <div class="filters">
+            <select id="filter-student"><option value="">All students</option></select>
+            <select id="filter-subject"><option value="">All subjects</option></select>
+            <button class="btn-sm" id="apply-filters">Apply</button>
+            <button class="btn-sm" id="clear-filters">Clear</button>
+          </div>
+
+          <div class="table-wrap">
+            <table id="results-table">
+              <thead>
+                <tr><th>STUDENT NAME</th><th>SUBJECT</th><th>MARKS</th><th>GRADE</th><th>EXAM DATE</th><th>ACTIONS</th></tr>
+              </thead>
+              <tbody id="results-body"></tbody>
+            </table>
+            <div id="results-state" class="state"></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal root (inserted by JS) -->
+  <div id="modal-root"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
